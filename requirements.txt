@@ -1,13 +1,8 @@
-#Need python 3.12.0
-python-dotenv
-openai
-requests
-langgraph
-langgraph_supervisor
-langchain
-langchain_community
-langchain-community
-markdown
-pillow
-flask
-
+python-dotenv>=1.0.1
+requests>=2.32.3
+langgraph>=0.2.34
+langchain>=0.3.13
+langchain-openai>=0.2.14
+chromadb>=0.5.23
+streamlit>=1.41.1
+pydantic>=2.10.4
